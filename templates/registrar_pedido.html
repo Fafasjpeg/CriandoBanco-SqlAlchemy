@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registrar Pedido</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/registros.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Registrar Pedido</h1>
+    <form action="" method="post">
+      <div>
+        <label for="descricao">Descrição do Pedido:</label>
+        <input type="text" name="descricao" required>
+      </div>
+      <div>
+        <label for="nome_cliente">Nome do Cliente:</label>
+        <input type="text" name="nome_cliente" required>
+      </div>
+      <div>
+        <label for="nome_produto">Nome do Produto:</label>
+        <input type="text" name="nome_produto" required>
+      </div>
+      <div>
+        <label for="quantidade">Quantidade:</label>
+        <input type="number" name="quantidade" min="1" required>
+      </div>
+      <input type="submit" value="Registrar">
+    </form>
+        <center><a href="/home">Voltar para a Página Inicial</a></center>
+
+
+    {% if messagecliente %}
+      <p style="color:red; text-align:center; margin-top: 10px;">{{ messagecliente }}</p>
+    {% endif %}
+    {% if messageproduto %}
+      <p style="color:red; text-align:center; margin-top: 10px;">{{ messageproduto }}</p>
+    {% endif %}
+  </div>
+</body>
+</html>

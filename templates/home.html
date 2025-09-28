@@ -11,8 +11,13 @@
             padding: 50px;
         }
         h1 {
-            color: #111827;
+            color: #1451d4;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
+        h2 {
+            color: #374151;
+            margin-top: 40px;
+        }   
         .btn {
             display: inline-block;
             margin: 10px;
@@ -28,15 +33,41 @@
         .btn:hover {
             background: #1e40af;
         }
+        .btn-green{
+            display: inline-block;
+            margin: 10px;
+            padding: 15px 25px;
+            font-size: 16px;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            text-decoration: none;
+            transition: background 0.3s;
+            background: #10b948;
+        }
+        .btn-green:hover {
+            background: #0c9239;
+        }
     </style>
 </head>
 <body>
     <h1>Bem-vindo ao Sistema de Banco de Dados - Meu Banquinho</h1>
-
+        <br>
+        <br>
+        <hr>
+    <h2>Listas em JSON</h2>
     <a href="/listarclientes" class="btn">Listar Clientes</a>
     <a href="/listarprodutos" class="btn">Listar Produtos</a>
     <a href="/listarpedidos" class="btn">Listar Pedidos</a>
     <a href="/listarfornecedores" class="btn">Listar Fornecedores</a>
+        <br>
+        <br>
+        <hr>
+    <h2>Registrar</h2>
+    <a href="/registrarCliente" class="btn-green">Registrar Clientes</a>
+    <a href="/registrarProduto" class="btn-green">Registrar Produtos</a>
+    <a href="/registrarPedido" class="btn-green">Registrar Pedidos</a>
+    <a href="/registrarFornecedor" class="btn-green">Registrar Fornecedores</a>
 
 </body>
 </html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registrar Fornecedor</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/registros.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Registrar Fornecedor</h1>
+    <form action="" method="post">
+      <div>
+        <label for="nome_fornecedor">Nome:</label>
+        <input type="text" name="nome_fornecedor" required>
+      </div>
+      <div>
+        <label for="cnpj">CNPJ:</label>
+        <input type="text" name="cnpj" required>
+      </div>
+      <input type="submit" value="Registrar">
+    </form>
+        <center><a href="/home">Voltar para a Página Inicial</a></center>
+
+  </div>
+</body>
+</html>
